@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY WORKSHOP | Anas</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Cairo:wght@600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #00f2fe;
+            --bg: #050508;
+            --card-bg: #0f0f15;
+            --text: #ffffff;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Cairo', sans-serif; }
+        body { background-color: var(--bg); color: var(--text); overflow-x: hidden; line-height: 1.6; }
+
+        header { height: 30vh; display: flex; justify-content: center; align-items: center; text-align: center; }
+        .workshop-title { font-family: 'Orbitron', sans-serif; font-size: clamp(1.8rem, 7vw, 4rem); letter-spacing: 5px; text-transform: uppercase; }
+        .workshop-title span { color: var(--primary); }
+
+        .container { max-width: 900px; margin: 0 auto; padding: 20px; }
+        .games-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+
+        .card {
+            background: var(--card-bg); border-radius: 15px; overflow: hidden;
+            border: 1px solid #1a1a25; transition: 0.3s;
+            display: flex; flex-direction: column;
+        }
+        .card:hover { transform: translateY(-5px); border-color: var(--primary); }
+
+        .img-wrapper { position: relative; height: 200px; background: #000; }
+        .card-img { width: 100%; height: 100%; object-fit: cover; }
+
+        .platform-tag {
+            position: absolute; top: 10px; left: 10px;
+            background: rgba(0,0,0,0.8); color: var(--primary);
+            padding: 4px 10px; border-radius: 5px; font-size: 0.7rem;
+            font-weight: bold; border: 1px solid var(--primary);
+        }
+
+        .card-body { padding: 20px; text-align: center; }
+        .card-title { font-family: 'Orbitron', sans-serif; font-size: 1.3rem; margin-bottom: 10px; color: #fff; }
+        
+        .tags-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin-bottom: 15px; }
+        .tag { background: #1a1a25; color: #888; padding: 3px 8px; border-radius: 4px; font-size: 0.6rem; }
+
+        .btn-dl {
+            display: block; width: 100%; padding: 12px; background: var(--primary); color: #000;
+            border: none; text-decoration: none; border-radius: 10px;
+            font-weight: 700; font-size: 0.85rem; transition: 0.2s; text-transform: uppercase;
+            text-align: center;
+        }
+        .btn-dl:hover { opacity: 0.9; box-shadow: 0 0 15px var(--primary); }
+
+        footer { padding: 40px; text-align: center; }
+        .social-links { display: flex; justify-content: center; gap: 25px; }
+        .social-links a { color: #333; font-size: 1.8rem; transition: 0.3s; }
+        .social-links a:hover { color: var(--primary); }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1 class="workshop-title">MY <span>WORKSHOP</span></h1>
+    </header>
+
+    <div class="container">
+        <div class="games-grid">
+            
+            <div class="card">
+                <div class="img-wrapper">
+                    <div class="platform-tag"><i class="fab fa-windows"></i> WINDOWS</div>
+                    <img src="drift in air.png" class="card-img" alt="Drift in Air">
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">DRIFT IN AIR</h3>
+                    <div class="tags-container">
+                        <span class="tag">Parkour</span>
+                        <span class="tag">Singleplayer</span>
+                        <span class="tag">3D</span>
+                    </div>
+                    <a href="https://docs.google.com/uc?export=download&confirm=t&id=1QbtXsmdQiOCs2gG_kpQ0ywBFi9SDDxY4" class="btn-dl">Download Now</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="img-wrapper">
+                    <div class="platform-tag"><i class="fab fa-windows"></i> WINDOWS</div>
+                    <img src="maezgame.png" class="card-img" alt="Maze Game">
+                </div>
+                <div class="card-body">
+                    <h3 class="card-title">MAZE GAME</h3>
+                    <div class="tags-container">
+                        <span class="tag">Horror</span>
+                        <span class="tag">3D</span>
+                        <span class="tag">Puzzle</span>
+                        <span class="tag">Singleplayer</span>
+                    </div>
+                    <a href="https://docs.google.com/uc?export=download&confirm=t&id=1vlMYSHv0Cy5P_2zIv3Uegwk6AI-4Dj1N" class="btn-dl">Download Now</a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <div class="social-links">
+            <a href="https://discord.com/invite/sc2N2ZxA3w" target="_blank"><i class="fab fa-discord"></i></a>
+            <a href="https://www.youtube.com/@anas_1123?si=xDGTl6zo_S5ELEw_" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://x.com/anas1123_?s=20" target="_blank"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+</body>
+</html>
